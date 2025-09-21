@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <p>0: Rock, 1: Paper, 2: Scissors</p>
+  <label for="user-input">Enter your input:</label>
+  <input id="user-input" type="text" name="user-input" />
+  <button onclick="UserInput()">Submit</button>
+
+  <script >
+
+function UserInput() {
+  var user = document.getElementById("user-input").value;
+  var bot = Math.floor(Math.random() * 3);
+  var result = "";
+
+  if (user == bot) {
+    result = "It's a draw.";
+  } else if (
+    (user == 0 && bot == 2) ||
+    (user == 1 && bot == 0) ||
+    (user == 2 && bot == 1)
+  ) {
+    result = "You win!";
+  } else {
+    result = "Bot wins!";
+  }
+ 
+  alert(
+    "You chose: " + getChoiceName(user) + "\n" +
+    "Bot chose: " + getChoiceName(bot) + "\n" +
+    "Result: " + result
+  );
+}
+
+function getChoiceName(value) {
+  if (value == 0) return "Rock";
+  if (value == 1) return "Paper";
+  if (value == 2) return "Scissors";
+  return "Unknown";
+}
+
+
+  </script>
+</body>
+</html>

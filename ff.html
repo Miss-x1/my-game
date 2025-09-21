@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<button onclick="alert('Hello js');">click me</button>
+<p id ="btw">สวัสดี</p>
+
+<button id="btww">joo </button>
+
+
+<script>
+
+const make=[1,2,3]
+
+let index=0
+
+const button=document.getElementById("btww")
+const text=document.getElementById("btw")
+
+button.addEventListener("click", function(){
+
+    text.textContent=make[index]
+    index=(index+1) % make.length
+})
+
+button.addEventListener("mouseover",function(){
+    const buttoen=document.getElementById("btww")
+btww.style.backgroundColor = "yellow";
+})
+
+button.addEventListener("mouseout",function  (){
+    const buttoen= document.getElementById("btww")
+    btww.style.backgroundColor = "red";
+
+});
+
+
+
+    </script>
+</body>
+</html>
